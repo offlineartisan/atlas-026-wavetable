@@ -1,10 +1,16 @@
 # atlas-026-wavetable
 
-SocaLabs 2-oscillator wavetable synth with custom WAV loading
+**Double scan** · Crossfade two scanning wavetable oscillators.
+
+![Atlas 026 Double scan CLAP editor with Balance, Detune, Warp and Cutoff controls](docs/screenshot.png)
+
+[More in Wavetables and textures](https://github.com/offlineartisan/gedk-atlas#wavetables-and-textures) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [FigBug/Wavetable](https://github.com/FigBug/Wavetable) (BSD-3-Clause) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — SocaLabs 2-oscillator wavetable synth with custom WAV loading
 
 ## Download (Linux & macOS CLAP)
 
